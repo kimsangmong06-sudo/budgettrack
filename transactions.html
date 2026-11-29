@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transactions — BudgetFlow</title>
+  <link rel="icon" href="./image/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-protected>
+
+  <!-- Sidebar (same on every page; only the "active" link changes) -->
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark"><i class="bi bi-wallet2"></i></span><span class="brand-name">BUDGETFLOW</span></div>
+
+    <p class="nav-label">Workspace</p>
+    <nav>
+      <a class="side-link" href="dashboard.html"><i class="bi bi-grid-1x2"></i><span>Dashboard</span></a>
+      <a class="side-link active" href="transactions.html"><i class="bi bi-arrow-left-right"></i><span>Transactions</span></a>
+      <a class="side-link" href="budgets.html"><i class="bi bi-pie-chart"></i><span>Budgets</span></a>
+      <a class="side-link" href="reports.html"><i class="bi bi-bar-chart"></i><span>Reports</span></a>
+    </nav>
+
+    <p class="nav-label">Preferences</p>
+    <a class="side-link" href="settings.html"><i class="bi bi-gear"></i><span>Settings</span></a>
+    <a class="side-link" href="usertrack.html"><i class="bi bi-people"></i><span>User track</span></a>
+
+    <div class="sidebar-footer">Personal finance workspace<br><br>Signed in as<br><strong id="footerUser"></strong></div>
+    <a class="side-link" id="logoutBtn" href="login.html"><i class="bi bi-box-arrow-left"></i><span>Log out</span></a>
+  </aside>
+
+  <!-- Page content -->
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="date" id="dateLabel">YOUR FINANCES</div>
+        <h1 class="page-title">Transactions</h1>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-primary btn-small" id="openTransaction"><i class="bi bi-plus-lg"></i> Add transaction</button>
+        <div class="user-chip"><span class="user-name" id="userName"></span><div class="avatar" id="userAvatar"></div></div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="card-head">
+        <div><h2 class="section-title">All transactions</h2><div class="small muted">Add, review and remove your records</div></div>
+        <div class="filters">
+          <input id="searchTransactions" placeholder="Search...">
+          <select id="typeFilter"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expense</option></select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title</th><th>Type</th><th>Category</th><th>Date</th><th class="text-end">Amount</th><th></th></tr></thead>
+          <tbody id="transactionsTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Pop-up form: add a transaction -->
+    <dialog id="transactionDialog">
+      <form id="transactionForm">
+        <h3>Add transaction</h3>
+        <p class="dialog-sub small muted">Record income or an expense</p>
+        <div class="field"><label for="txTitle">Transaction name</label><input id="txTitle" placeholder="e.g. Groceries" required></div>
+        <div class="field-row">
+          <div class="field"><label for="txType">Type</label><select id="txType"><option value="expense">Expense</option><option value="income">Income</option></select></div>
+          <div class="field"><label for="txAmount">Amount</label><input id="txAmount" type="number" min="0.01" step="0.01" placeholder="0.00" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="txCategory">Category</label><select id="txCategory"><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Health</option><option>Education</option><option>Salary</option><option>Freelance</option><option>Other</option></select></div>
+          <div class="field"><label for="txDate">Date</label><input id="txDate" type="date" required></div>
+        </div>
+        <div class="field"><label for="txNote">Note (optional)</label><input id="txNote" placeholder="Add a short note"></div>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-light" id="cancelTransaction">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save transaction</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+
+  <!-- <script src="js/store.js"></script>
+  <script src="js/transactions.js"></script> -->
+</body>
+</html>

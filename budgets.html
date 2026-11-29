@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budgets — BudgetFlow</title>
+  <link rel="icon" href="./image/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-protected>
+
+  <!-- Sidebar (same on every page; only the "active" link changes) -->
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark"><i class="bi bi-wallet2"></i></span><span class="brand-name">BUDGETFLOW</span></div>
+
+    <p class="nav-label">Workspace</p>
+    <nav>
+      <a class="side-link" href="dashboard.html"><i class="bi bi-grid-1x2"></i><span>Dashboard</span></a>
+      <a class="side-link" href="transactions.html"><i class="bi bi-arrow-left-right"></i><span>Transactions</span></a>
+      <a class="side-link active" href="budgets.html"><i class="bi bi-pie-chart"></i><span>Budgets</span></a>
+      <a class="side-link" href="reports.html"><i class="bi bi-bar-chart"></i><span>Reports</span></a>
+    </nav>
+
+    <p class="nav-label">Preferences</p>
+    <a class="side-link" href="settings.html"><i class="bi bi-gear"></i><span>Settings</span></a>
+    <a class="side-link" href="usertrack.html"><i class="bi bi-people"></i><span>User track</span></a>
+
+    <div class="sidebar-footer">Personal finance workspace<br><br>Signed in as<br><strong id="footerUser"></strong></div>
+    <a class="side-link" id="logoutBtn" href="login.html"><i class="bi bi-box-arrow-left"></i><span>Log out</span></a>
+  </aside>
+
+  <!-- Page content -->
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="date" id="dateLabel">YOUR FINANCES</div>
+        <h1 class="page-title">Budgets</h1>
+      </div>
+      <div class="topbar-actions">
+        
+        <div class="user-chip"><span class="user-name" id="userName"></span><div class="avatar" id="userAvatar"></div></div>
+      </div>
+    </header>
+
+    <div class="card-head">
+      <div><h2 class="section-title">Monthly budgets</h2><div class="small muted">Track spending against your category limits</div></div>
+      <button class="btn btn-primary btn-small" id="openBudget"><i class="bi bi-plus-lg"></i> Set budget</button>
+    </div>
+    <section id="budgetCards" class="budget-grid"></section>
+
+    <!-- Pop-up form: set a budget -->
+    <dialog id="budgetDialog">
+      <form id="budgetForm">
+        <h3>Set category budget</h3>
+        <p class="dialog-sub small muted">Choose a category and a monthly limit</p>
+        <div class="field"><label for="budgetCategory">Category</label><select id="budgetCategory"><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Health</option><option>Education</option><option>Other</option></select></div>
+        <div class="field"><label for="budgetAmount">Monthly limit</label><input id="budgetAmount" type="number" min="1" step="0.01" placeholder="e.g. 300" required></div>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-light" id="cancelBudget">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save budget</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+
+  <!-- <script src="js/store.js"></script>
+  <script src="js/budgets.js"></script> -->
+</body>
+</html>

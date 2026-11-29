@@ -1,0 +1,212 @@
+/* login.css - login page only */
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background: #fff;
+}
+
+
+/* left side */
+
+.login-art {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 6vw, 76px);
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(circle at 20% 20%, #2b7654 0, transparent 34%),
+    linear-gradient(145deg, #0d2c22, #174b37);
+}
+
+/* the big circles in the corner */
+.login-art::after {
+  content: "";
+  position: absolute;
+  right: -150px;
+  bottom: -160px;
+  width: 460px;
+  height: 460px;
+  border-radius: 50%;
+  border: 1px solid #ffffff20;
+  box-shadow:
+    0 0 0 45px #ffffff08,
+    0 0 0 90px #ffffff06;
+}
+
+.login-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+}
+
+.login-copy h1 {
+  margin: 24px 0 16px;
+  font-size: clamp(2.4rem, 5vw, 4.3rem);
+  line-height: 1.06;
+  letter-spacing: -2px;
+}
+
+.login-copy p {
+  max-width: 430px;
+  color: #c3d9cd;
+  font-size: 1.05rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 30px;
+  background: #ffffff1b;
+  color: #c8f5d9;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.login-footer {
+  position: relative;
+  z-index: 1;
+  color: #ffffffa0;
+  font-size: 0.85rem;
+}
+
+
+/* overview card on the left */
+
+.preview-card {
+  max-width: 430px;
+  margin-top: 28px;
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid #ffffff2b;
+  background: #ffffff12;
+  backdrop-filter: blur(8px);
+}
+
+.preview-card .label {
+  font-size: 0.8rem;
+  color: #ffffffa0;
+}
+
+.preview-card .amount {
+  margin: 4px 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.preview-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.preview-row div {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  background: #ffffff12;
+}
+
+.preview-row small {
+  display: block;
+  color: #ffffffa0;
+}
+
+
+/* right side - the form */
+
+.login-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 24px;
+}
+
+.login-form {
+  width: min(420px, 100%);
+}
+
+.login-form .welcome {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.login-form h2 {
+  margin: 6px 0 8px;
+  font-size: 1.8rem;
+  letter-spacing: -0.8px;
+}
+
+.login-form .intro {
+  margin-bottom: 26px;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap input {
+  padding-right: 46px;
+}
+
+.password-wrap button {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  padding: 8px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  font-size: 0.85rem;
+}
+
+.form-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.error-text {
+  min-height: 1.2em;
+  margin-top: 14px;
+  color: var(--expense);
+  font-size: 0.85rem;
+}
+
+.demo-note {
+  margin-top: 22px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #dceee2;
+  background: #f0f8f2;
+  color: #456451;
+  font-size: 0.85rem;
+}
+
+
+/* phones: hide the left side */
+
+@media (max-width: 700px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-art {
+    display: none;
+  }
+}

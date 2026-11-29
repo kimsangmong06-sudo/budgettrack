@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings — BudgetFlow</title>
+  <link rel="icon" href="./image/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-protected>
+
+  <!-- Sidebar (same on every page; only the "active" link changes) -->
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark"><i class="bi bi-wallet2"></i></span><span class="brand-name">BUDGETFLOW</span></div>
+
+    <p class="nav-label">Workspace</p>
+    <nav>
+      <a class="side-link" href="dashboard.html"><i class="bi bi-grid-1x2"></i><span>Dashboard</span></a>
+      <a class="side-link" href="transactions.html"><i class="bi bi-arrow-left-right"></i><span>Transactions</span></a>
+      <a class="side-link" href="budgets.html"><i class="bi bi-pie-chart"></i><span>Budgets</span></a>
+      <a class="side-link" href="reports.html"><i class="bi bi-bar-chart"></i><span>Reports</span></a>
+    </nav>
+
+    <p class="nav-label">Preferences</p>
+    <a class="side-link active" href="settings.html"><i class="bi bi-gear"></i><span>Settings</span></a>
+    <a class="side-link" href="usertrack.html"><i class="bi bi-people"></i><span>User track</span></a>
+
+    <div class="sidebar-footer">Personal finance workspace<br><br>Signed in as<br><strong id="footerUser"></strong></div>
+    <a class="side-link" id="logoutBtn" href="login.html"><i class="bi bi-box-arrow-left"></i><span>Log out</span></a>
+  </aside>
+
+  <!-- Page content -->
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <div class="date" id="dateLabel">YOUR FINANCES</div>
+        <h1 class="page-title">Settings</h1>
+      </div>
+      <div class="topbar-actions">
+        
+        <div class="user-chip"><span class="user-name" id="userName"></span><div class="avatar" id="userAvatar"></div></div>
+      </div>
+    </header>
+
+    <section class="card settings-card">
+      <h2 class="section-title">Settings</h2>
+      <p class="small muted" style="margin-bottom:22px">Customize how amounts are displayed.</p>
+      <div class="field">
+        <label for="currencySelect">Currency</label>
+        <select id="currencySelect">
+          <option value="USD">USD — US Dollar ($)</option>
+          <option value="KHR">KHR — Cambodian Riel (៛)</option>
+          <option value="EUR">EUR — Euro (€)</option>
+          <option value="THB">THB — Thai Baht (฿)</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" id="saveSettings">Save settings</button>
+      <div class="settings-reset">
+        <div><strong>Reset demo data</strong><div class="small muted">Restore the example transactions and budgets.</div></div>
+        <button class="btn btn-outline-danger btn-small" id="resetData">Reset data</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- <script src="js/store.js"></script>
+  <script src="js/settings.js"></script> -->
+</body>
+</html>

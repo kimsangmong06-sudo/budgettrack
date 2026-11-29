@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in — BudgetFlow</title>
+  <link rel="icon" href="./image/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="login-page">
+
+    <!-- Left: brand message -->
+    <section class="login-art">
+      <div class="brand"><span class="brand-mark"><i class="bi bi-wallet2"></i></span><span>BUDGETFLOW</span></div>
+
+      <div class="login-copy">
+        <span class="tag"><i class="bi bi-shield-check"></i> Your money, in focus</span>
+        <h1>Make every<br> dollar count.</h1>
+        <p>One clear view of your income, expenses and savings goals. Build better money habits, one day at a time.</p>
+
+        <div class="preview-card">
+          <div class="label">MONTHLY OVERVIEW</div>
+          <div class="amount">$2,840.00</div>
+          <div class="label">Available balance</div>
+          <div class="preview-row">
+            <div><small>Income</small><strong>$3,500</strong></div>
+            <div><small>Expenses</small><strong>$660</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="login-footer">Simple budgeting. Better decisions.</div>
+    </section>
+
+    <!-- Right: sign-in form -->
+    <section class="login-panel">
+      <form class="login-form" action="dashboard.html" method="get">
+        <div class="welcome muted">Welcome back</div>
+        <h2>Sign in to your account</h2>
+        <p class="intro muted">Enter your details to open your dashboard.</p>
+
+        <div class="field">
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" name="email" type="email" placeholder="yourname@gmail.com"
+                pattern="(sathyachuon|vibolyoeung|khoeunseyha|khempich|kimsangmong)@gmail\.com"
+                title="Use your name + @gmail.com, for example sathyachuon@gmail.com" required>
+        </div>
+
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <div class="password-wrap">
+            <input id="loginPassword" type="password" placeholder="Type any password" required>
+          </div>
+        </div>
+
+        <div class="form-options">
+          <label><input type="checkbox" checked> Remember me</label>
+          <span class="muted">Team access</span>
+        </div>
+
+        <button class="btn btn-primary btn-block" type="submit">Sign in <i class="bi bi-arrow-right"></i></button>
+
+        <div class="demo-note"><i class="bi bi-info-circle"></i> Sign in with your name and @gmail.com (for example sathyachuon@gmail.com). Any password works. This prototype stores data only in this browser.</div>
+      </form>
+    </section>
+
+  </main>
+</body>
+</html>
