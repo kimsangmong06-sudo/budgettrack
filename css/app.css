@@ -1,4 +1,4 @@
-/* app.css - sidebar and all pages after login */
+/* main page */
 
 
 /* sidebar */
@@ -70,7 +70,7 @@
 }
 
 
-/* main area and top bar */
+/* main area and top */
 
 .main {
   margin-left: 250px;
@@ -125,7 +125,7 @@
 }
 
 
-/* cards and layout grids */
+/* cards and layout  */
 
 .card {
   padding: 22px;
@@ -179,7 +179,7 @@
 }
 
 
-/* stat cards (dashboard) */
+/* stat (dashboard) */
 
 .stat-top {
   display: flex;
@@ -539,7 +539,7 @@ dialog .dialog-sub {
 }
 
 
-/* phones: sidebar becomes icons only */
+/* phones: sidebar becomes icons */
 
 @media (max-width: 700px) {
   .sidebar {
