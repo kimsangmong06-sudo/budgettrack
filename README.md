@@ -7,8 +7,8 @@ The system allows an administrator to manage personal financial records, monitor
 
 + When logging in, you need to enter an email, and there are 5 placeholder/alternative emails:
 
-sathyachoun@gmail.com
 vibolyoeung@gmail.com
+sathyachoun@gmail.com
 kimsangmong@gmail.com
 khempich@gmail.com
 khoeunseyha@gmail.com
